@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Flora &amp; Beast</title>
+  <meta name="description" content="This page has wandered off the trail. Return to the Flora &amp; Beast field guide.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2D5A3D">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('fb-theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="Flora and Beast home">
+        <img class="brand-crest" src="./assets/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-wordmark">
+          <span class="brand-name">Flora &amp; Beast</span>
+          <span class="brand-sub">Field Journal Game</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to Nocturnal Field Guide theme">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="./">Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="notfound-wrap">
+    <div class="container" style="display:flex; justify-content:center">
+      <div class="notfound-card">
+        <svg class="notfound-compass" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 4"/>
+          <circle cx="50" cy="50" r="35" fill="var(--primary-container)" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M50 16 L58 46 L50 50 L42 46 Z" fill="#C86D51"/>
+          <path d="M50 84 L42 54 L50 50 L58 54 Z" fill="var(--primary)"/>
+          <circle cx="50" cy="50" r="4.5" fill="#D4A017" stroke="var(--surface-elevated)" stroke-width="2"/>
+          <text x="50" y="13" text-anchor="middle" fill="var(--ink-muted)" font-size="7" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">N</text>
+        </svg>
+
+        <div class="notfound-code">Error 404 &bull; Uncharted Territory</div>
+        <h1>This page wandered off the trail.</h1>
+        <p>We couldn&rsquo;t find that entry in the Flora &amp; Beast field guide. Head back to camp or check our compliance pages below.</p>
+
+        <div class="hero-cta-row" style="justify-content:center; margin:1.6rem 0 0">
+          <a class="btn btn-primary" href="./">Return to Field Guide</a>
+          <a class="btn btn-secondary" href="./privacy/">Privacy Policy</a>
+          <a class="btn btn-secondary" href="./terms/">Terms &amp; Legal</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0">
+        <span>&copy; 2026 Flora &amp; Beast &bull; Unofficial field-journal game powered by public iNaturalist data</span>
+        <span><a href="./privacy/">Privacy</a> &bull; <a href="./terms/">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Local reference resources (never commit or push)
+_resources/
+_recources/
+
+# OS & file manager metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp

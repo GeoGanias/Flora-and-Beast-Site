@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Flora and Beast crest">
+  <circle cx="32" cy="32" r="30" fill="#2D5A3D"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#D4A017" stroke-width="1.6" stroke-dasharray="2.5 2"/>
+  <path d="M32 10 L35.2 21.5 L32 18.8 L28.8 21.5 Z" fill="#D4A017"/>
+  <path d="M32 52 C20 44, 15 31, 22 20 C26 14, 30 17, 32 23 C34 17, 38 14, 42 20 C49 31, 44 44, 32 52 Z" fill="#FCF9F2" fill-opacity="0.14"/>
+  <path d="M32 50 C32 42, 32 30, 32 20" stroke="#FCF9F2" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 44 C26 42, 22 38, 20 33 C25 34, 29 37, 32 42 Z" fill="#8AB896"/>
+  <path d="M32 37 C26 35, 23 31, 22 26 C26 28, 30 31, 32 35 Z" fill="#FCF9F2"/>
+  <path d="M32 30 C28 28, 26 25, 25 22 C28 23, 30 25, 32 28 Z" fill="#FCF9F2"/>
+  <path d="M32 42 C38 40, 42 36, 44 31 C39 32, 35 35, 32 40 Z" fill="#C86D51"/>
+  <path d="M32 35 C37 33, 40 29, 41 25 C37 26, 34 29, 32 33 Z" fill="#FCF9F2"/>
+  <path d="M32 28 C36 26, 38 24, 39 21 C36 22, 34 24, 32 27 Z" fill="#FCF9F2"/>
+  <circle cx="32" cy="50" r="2.2" fill="#D4A017"/>
+</svg>
