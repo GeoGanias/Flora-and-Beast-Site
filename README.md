@@ -5,7 +5,7 @@ Static landing page and Google Play Console compliance site for **Flora & Beast*
 - **Architecture:** Zero-build pure HTML5, CSS3 (exact palette from the app's `Color.kt`), and lightweight vanilla ES6 JavaScript.
 - **Operating Cost:** **$0/month forever** — no backend servers, no npm build step, no tracking scripts, no cookie banners.
 - **Hosting:** **Cloudflare Workers Static Assets** (configured via `wrangler.jsonc` and `.assetsignore`).
-- **Live Target URL:** `https://flora-and-beast.<your-subdomain>.workers.dev/` (or any custom domain connected in Cloudflare)
+- **Live Target URL:** `https://flora-and-beast.geoganias.workers.dev/` (or any custom domain connected in Cloudflare)
 - **GitHub Repository:** `https://github.com/GeoGanias/Flora-and-Beast-Site`
 
 > **Note:** Local reference files inside `_resources/` (or `_recources/`) are strictly ignored by `.gitignore` and must never be committed or pushed.
@@ -43,9 +43,7 @@ FloraAndBeastSite/
 4. Cloudflare automatically detects `wrangler.jsonc` and deploys the root folder as **Cloudflare Workers Static Assets** (no `main` script, `html_handling: "auto-trailing-slash"`, `not_found_handling: "404-page"`). `.assetsignore` keeps `README.md`, `wrangler.jsonc`, `.gitignore`, `_headers`, `_recources/`, and `_resources/` out of the uploaded asset bundle.
 5. **Optional CLI deploy:** From the repo root, run `npx wrangler deploy`.
 
-All internal links and asset paths are strictly relative (`./` and `../`), so the site works seamlessly on Cloudflare Workers Static Assets (`workers.dev`), local preview servers, or any future custom domain.
-
-> **Note on canonical URLs:** Before launch, update the placeholder canonical and Open Graph URLs inside `index.html`, `privacy/index.html`, and `terms/index.html` to match your live `workers.dev` or custom domain URL.
+All internal links and asset paths in the main pages are strictly relative (`./` and `../`), while `404.html` uses root-absolute paths (`/`) so it stays properly styled from any nested missing route.
 
 ---
 
